@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Limelight&family=Lobster&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/app.css">
+  <script src="js/jquery.js" defer></script>
+  <script src="js/Movie.js" defer></script>
+  <script src="js/MovieVideo.js" defer></script>
+  <script src="js/app.js" defer></script>
+  <title>CineVault | Movie Search + Watchlist</title>
+</head>
+<body onload="startup();">
+
+  <div id="lightbox" onclick="hideBox();">
+    <img id="lightboxImage" src="https://placeholdit.com/500x500" alt="The Big Picture">
+  </div>
+  <div id="logo">
+    <img src="assets/images/logoNew.png" alt="CineVault logo">
+  </div>
+  <div id="social">
+    <img src="assets/images/dragonbit-64.png" alt="dragonbit" class="socialIcon">
+    <img src="assets/images/linkedin-64.png" alt="linkedIn" class="socialIcon">
+    <img src="assets/images/twitter-64.png" alt="twitter" class="socialIcon">
+  </div>
+  <div id="hamburger" onclick="toggleMenu();">
+    <div class="bar"></div>
+    <div class="bar"></div>
+    <div class="bar"></div>
+  </div>
+  <nav class="limelightRegular">
+    <a href="#" title="home" onclick="closeNav();">home</a>
+    <a href="#latest" title="latest" onclick="closeNav();">latest</a>
+    <a href="#results" title="results" onclick="closeNav();">results</a>
+    <a href="#about" title="about" onclick="closeNav();">about</a>
+  </nav>
+  <div id="search">
+    <img id="smlLogo" src="assets/images/smlLogoNew.png" alt="logo">
+    <input type="text" id="txtSearch" placeholder="Search movies (press Enter)" onkeydown="if(event.key==='Enter') searchMovies();">
+  </div>
+  <div id="watchIcon"><span id="watchCount">0</span>
+    <img src="assets/images/watchIcon.png" alt="Watch List" onclick="toggleWatchPanel();">
+  </div>
+    <div id="watchPanel">
+    <div id="watchHeader">
+      <span id="watchTitle">Watchlist</span>
+      <span id="watchClose" onclick="toggleWatchPanel();">X</span>
+    </div>
+    <div id="watchItems"></div>
+  </div>
+
+<div id="moviePanel">
+    <div id="controls"><span id="closeBtn" onclick="toggleMoviePanel();">X</span></div>
+  </div>
+
+  <div id="grid">
+    <header>
+      <div id="hero">
+        <h1 class="limelightRegular">CineVault</h1>
+        <p class="lobsterRegular">Search • Trailers • Watchlist</p>
+      </div>
+    </header>
+    <div id="latest"></div>
+    <div id="results"></div>
+    <div id="about"></div>
+    <footer>
+      <p>&copy; 2026 CineVault • Built by Firas Altaweel</p>
+    </footer>
+  </div>
+</body>
+</html>

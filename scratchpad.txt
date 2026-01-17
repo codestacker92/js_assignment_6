@@ -1,0 +1,2 @@
+// url('https://media.themoviedb.org/t/p/w1920_and_h800_multi_faces/rI4waA7VlRAynrYUUpiPScsdPm8.jpg');
+  moviePanel.setAttribute('style', `background: url(https://media.themoviedb.org/t/p/w1920_and_h800_multi_faces${movie.backdropPath});`);
